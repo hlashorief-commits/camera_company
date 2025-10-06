@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CAMERA — الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">📷</div>
+        <div class="brand-text">
+          <h1>CAMERA</h1>
+          <p class="tag">حلول المراقبة والأمن</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="services.html">الخدمات</a>
+        <a href="contact.html" class="btn-link">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h2>جودة — أمان — رؤية أوضح</h2>
+          <p>نوفر أنظمة كاميرات مراقبة عالية الجودة للمنشآت السكنية والتجارية مع خدمات التركيب والدعم الفني.</p>
+          <div class="hero-ctas">
+            <a href="products.html" class="btn primary">شاهد منتجاتنا</a>
+            <a href="contact.html" class="btn outline">اطلب عرض سعر</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero_image.jpg" alt="كاميرا مراقبة">
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section products-section">
+      <div class="container">
+        <h3 class="section-title">منتجاتنا</h3>
+        <div class="products-grid">
+          <article class="product-card">
+            <img src="images/product_bullet.jpg" alt="Bullet Camera">
+            <h4>كاميرا بوليت</h4>
+            <p>مثالية للمرافق الخارجية بدقة عالية ومقاومة للعوامل الجوية.</p>
+            <a class="card-btn" href="contact.html">اطلب الآن</a>
+          </article>
+          <article class="product-card">
+            <img src="images/product_dome.jpg" alt="Dome Camera">
+            <h4>كاميرا دوم</h4>
+            <p>تصميم أنيق يصلح للمكاتب والمحلات، رؤية ليلية ممتازة.</p>
+            <a class="card-btn" href="contact.html">اطلب الآن</a>
+          </article>
+          <article class="product-card">
+            <img src="images/product_box.jpg" alt="Box Camera">
+            <h4>كاميرا بوكس</h4>
+            <p>مرنة في التركيب وتدعم عدسات قابلة للتبديل للحاجة الاحترافية.</p>
+            <a class="card-btn" href="contact.html">اطلب الآن</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> CAMERA — جميع الحقوق محفوظة.</p>
+      <div class="socials">
+        <a href="#">فيسبوك</a>
+        <a href="#">انستجرام</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

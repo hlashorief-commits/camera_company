@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تواصل معنا — CAMERA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">📷</div>
+        <div class="brand-text">
+          <h1>CAMERA</h1>
+          <p class="tag">حلول المراقبة والأمن</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="services.html">الخدمات</a>
+        <a href="contact.html" class="active btn-link">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-content">
+    <h2>تواصل معنا</h2>
+    <p>للاستفسارات وطلب عروض الأسعار، يمكنك التواصل معنا من خلال النموذج أدناه:</p>
+    <form class="contact-form" action="mailto:info@camera.com" method="post" enctype="text/plain">
+      <label>الاسم:</label>
+      <input type="text" name="name" required>
+      <label>البريد الإلكتروني:</label>
+      <input type="email" name="email" required>
+      <label>رقم الهاتف:</label>
+      <input type="tel" name="phone" required>
+      <label>الرسالة:</label>
+      <textarea name="message" rows="5" required></textarea>
+      <button type="submit" class="btn primary">إرسال</button>
+    </form>
+    <div class="contact-info">
+      <p>📞 الهاتف: 01117734724</p>
+      <p>📧 البريد: info@camera.com</p>
+      <p>📍 العنوان: كفر الشيخ، مصر</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© <span id="year"></span> CAMERA — جميع الحقوق محفوظة.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
